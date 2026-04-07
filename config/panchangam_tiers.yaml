@@ -1,0 +1,107 @@
+# Tamil Panchangam Festival Significance Tiers
+# Used by festival_registry.py and feature_builder.py
+
+tiers:
+  "0":
+    label: "Ordinary"
+    multiplier_low: 1.0
+    multiplier_high: 1.0
+    description: "Regular weekday with no special significance"
+
+  "1":
+    label: "Regular Auspicious"
+    multiplier_low: 1.5
+    multiplier_high: 2.0
+    description: "Pradosham, Ekadasi, Ashtami, Chaturdasi, Amavasya, Pournami"
+
+  "2":
+    label: "Important Festival"
+    multiplier_low: 2.5
+    multiplier_high: 4.0
+    description: "Navaratri, Skanda Sashti (non-Palani), Maha Shivaratri (non-peak)"
+
+  "3":
+    label: "Major Festival"
+    multiplier_low: 5.0
+    multiplier_high: 8.0
+    description: "Karthigai Deepam (TVA), Aadi Pooram (TVM), Thaipusam (PAL), Brahmotsavam"
+
+  "4":
+    label: "Extraordinary Event"
+    multiplier_low: 15.0
+    multiplier_high: 50.0
+    description: "Mahamaham (12-year), Centenary Kumbhabhishekam"
+
+# Coincidence scoring additive rules
+coincidence_scoring:
+  sunday: 2
+  saturday: 1
+  school_holiday: 1
+  government_holiday: 1
+  three_day_weekend: 2
+  two_tier3_festivals_coincide: 2
+  amavasya_on_named_festival: 1
+  pournami_on_named_festival: 1
+
+# Auspiciousness score reference
+# Source: Tamil Panchangam tradition (Thirukanitha Panchangam)
+tithi_auspiciousness:
+  1: 0.7   # Pratipada
+  2: 0.6   # Dwitiya
+  3: 0.8   # Tritiya
+  4: 0.5   # Chaturthi
+  5: 0.7   # Panchami
+  6: 0.6   # Shashthi
+  7: 0.8   # Saptami
+  8: 0.5   # Ashtami
+  9: 0.6   # Navami
+  10: 0.7  # Dashami
+  11: 0.9  # Ekadasi
+  12: 0.8  # Dwadasi
+  13: 0.6  # Trayodashi
+  14: 0.5  # Chaturdashi
+  15: 1.0  # Pournami (full moon)
+  16: 0.7
+  17: 0.6
+  18: 0.5
+  19: 0.4
+  20: 0.6
+  21: 0.7
+  22: 0.6
+  23: 0.5
+  24: 0.7
+  25: 0.6
+  26: 0.9  # Ekadasi (Krishna paksha)
+  27: 0.5
+  28: 0.6  # Pradosham (Krishna)
+  29: 0.4  # Chaturdashi (Krishna)
+  30: 0.8  # Amavasya (new moon)
+
+nakshatra_auspiciousness:
+  1: 0.8   # Ashwini
+  2: 0.5   # Bharani
+  3: 0.9   # Krittika (Karthigai)
+  4: 0.9   # Rohini
+  5: 0.7   # Mrigashira
+  6: 0.4   # Ardra
+  7: 0.9   # Punarvasu
+  8: 0.9   # Pushya (Poosam)
+  9: 0.5   # Ashlesha
+  10: 0.9  # Magha (Magham)
+  11: 0.9  # Purva Phalguni (Pooram)
+  12: 0.9  # Uttara Phalguni (Uthiram)
+  13: 0.8  # Hasta (Hastam)
+  14: 0.7  # Chitra
+  15: 0.7  # Swati
+  16: 0.7  # Vishakha
+  17: 0.8  # Anuradha
+  18: 0.5  # Jyeshtha
+  19: 0.4  # Mula (Moolam)
+  20: 0.7  # Purva Ashadha (Pooradam)
+  21: 0.8  # Uttara Ashadha (Uthiradam)
+  22: 0.9  # Shravana (Thiruvonam)
+  23: 0.6  # Dhanishtha (Avittam)
+  24: 0.5  # Shatabhisha (Sathayam)
+  25: 0.6  # Purva Bhadrapada (Poorattathi)
+  26: 0.8  # Uttara Bhadrapada (Uthirattathi)
+  27: 0.9  # Revati

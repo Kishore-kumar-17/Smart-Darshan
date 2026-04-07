@@ -1,0 +1,126 @@
+temples:
+  TVM001:
+    name: "Arulmigu Meenakshi Sundareswarar"
+    town: "Madurai"
+    district: "Madurai"
+    lat: 9.9195
+    lon: 78.1193
+    deity: "Meenakshi Amman / Sundareswarar"
+    tier: 1
+    avg_ordinary_footfall: 25000
+    peak_festival_footfall: 400000
+    has_parking: true
+    has_tnstc_specials: true
+    data_start_year: 2017
+    catchment_radius_km: 300
+    nearby_temples:
+      - {id: TVA001, distance_km: 140}
+      - {id: PAL001, distance_km: 130}
+
+  TVA001:
+    name: "Arulmigu Arunachaleswarar"
+    town: "Tiruvannamalai"
+    district: "Tiruvannamalai"
+    lat: 12.2317
+    lon: 79.0667
+    deity: "Arunachaleswarar / Unnamalai Amman"
+    tier: 1
+    avg_ordinary_footfall: 15000
+    peak_festival_footfall: 500000
+    has_parking: true
+    has_tnstc_specials: true
+    data_start_year: 2016
+    catchment_radius_km: 250
+    signature_festival: "Karthigai Deepam"
+    nearby_temples:
+      - {id: TVM001, distance_km: 140}
+      - {id: CHI001, distance_km: 110}
+
+  PAL001:
+    name: "Arulmigu Dhandayuthapani Swamy"
+    town: "Palani"
+    district: "Dindigul"
+    lat: 10.4484
+    lon: 77.5248
+    deity: "Murugan (Dhandayuthapani)"
+    tier: 1
+    avg_ordinary_footfall: 20000
+    peak_festival_footfall: 300000
+    has_parking: true
+    has_tnstc_specials: true
+    data_start_year: 2017
+    catchment_radius_km: 200
+    signature_festival: "Thaipusam"
+    nearby_temples:
+      - {id: TVM001, distance_km: 130}
+      - {id: MAD001, distance_km: 80}
+
+  RAM001:
+    name: "Arulmigu Ramanathaswamy"
+    town: "Rameswaram"
+    district: "Ramanathapuram"
+    lat: 9.2885
+    lon: 79.3176
+    deity: "Ramanathaswamy / Parvathavarthini"
+    tier: 1
+    avg_ordinary_footfall: 18000
+    peak_festival_footfall: 250000
+    has_parking: true
+    has_tnstc_specials: true
+    data_start_year: 2018
+    catchment_radius_km: 350
+    nearby_temples:
+      - {id: TVM001, distance_km: 210}
+
+  CHI001:
+    name: "Arulmigu Thillai Nataraja"
+    town: "Chidambaram"
+    district: "Cuddalore"
+    lat: 11.3994
+    lon: 79.6936
+    deity: "Nataraja / Sivagami"
+    tier: 1
+    avg_ordinary_footfall: 12000
+    peak_festival_footfall: 180000
+    has_parking: true
+    has_tnstc_specials: true
+    data_start_year: 2018
+    catchment_radius_km: 200
+    nearby_temples:
+      - {id: TVA001, distance_km: 110}
+
+  MAD001:
+    name: "Arulmigu Madurai Veeran"
+    town: "Madurai"
+    district: "Madurai"
+    lat: 9.9252
+    lon: 78.1198
+    deity: "Madurai Veeran"
+    tier: 2
+    avg_ordinary_footfall: 5000
+    peak_festival_footfall: 80000
+    has_parking: false
+    has_tnstc_specials: false
+    data_start_year: 2019
+    catchment_radius_km: 100
+    nearby_temples:
+      - {id: TVM001, distance_km: 2}
+
+  CUM001:
+    name: "Arulmigu Kumbeswarar"
+    town: "Kumbakonam"
+    district: "Thanjavur"
+    lat: 10.9601
+    lon: 79.3788
+    deity: "Kumbeswarar / Mangalambika"
+    tier: 2
+    avg_ordinary_footfall: 8000
+    peak_festival_footfall: 1500000
+    has_parking: true
+    has_tnstc_specials: true
+    data_start_year: 2016
+    catchment_radius_km: 400
+    special_event: "Mahamaham (12-year cycle)"
+    mahamaham_years: [2004, 2016, 2028]
+    nearby_temples:
+      - {id: CHI001, distance_km: 65}

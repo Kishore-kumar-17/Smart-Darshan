@@ -1,0 +1,70 @@
+model:
+  lgbm_p50:
+    objective: regression
+    metric: rmse
+    num_leaves: 63
+    learning_rate: 0.05
+    feature_fraction: 0.8
+    bagging_fraction: 0.8
+    bagging_freq: 5
+    min_child_samples: 10
+    n_estimators: 500
+    early_stopping_rounds: 50
+    verbose: -1
+
+  lgbm_p10:
+    objective: quantile
+    alpha: 0.10
+    metric: quantile
+    num_leaves: 63
+    learning_rate: 0.05
+    feature_fraction: 0.8
+    bagging_fraction: 0.8
+    bagging_freq: 5
+    min_child_samples: 10
+    n_estimators: 500
+    early_stopping_rounds: 50
+    verbose: -1
+
+  lgbm_p90:
+    objective: quantile
+    alpha: 0.90
+    metric: quantile
+    num_leaves: 63
+    learning_rate: 0.05
+    feature_fraction: 0.8
+    bagging_fraction: 0.8
+    bagging_freq: 5
+    min_child_samples: 10
+    n_estimators: 500
+    early_stopping_rounds: 50
+    verbose: -1
+
+training:
+  cv_strategy: time_series_forward_chain
+  min_train_years: 3
+  holdout_year: -1  # last year
+  festival_day_min_fraction: 0.20
+  shap_top_n: 10
+  random_seed: 42
+
+conformal:
+  target_coverage: 0.80
+  day_type_strata:
+    - ordinary
+    - major_festival
+    - extraordinary
+
+evaluation:
+  mape_targets:
+    ordinary: 0.15
+    major_festival: 0.25
+    extraordinary: 0.40
+  interval_coverage_target: 0.80
+
+features:
+  google_trends_lag_days: 28
+  parking_use_last_year: true
+  tnstc_announced_days_ahead: 30
+  cross_temple_max_distance_km: 150
+  cross_temple_correlation_pvalue: 0.05
